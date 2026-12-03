@@ -66,8 +66,6 @@ Beyond my Java and Spring Boot foundation, I work on personal projects using **G
 ![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-20232A?style=flat-square&logo=nextdotjs&logoColor=white)
 
-**AI & Machine Learning**
-
 **AI & LLM Engineering**
 
 ![LangChain](https://img.shields.io/badge/LangChain-20232A?style=flat-square&logo=langchain&logoColor=white)
